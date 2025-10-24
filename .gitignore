@@ -1,0 +1,50 @@
+# Dependencies
+node_modules
+pnpm-lock.yaml
+
+# Build outputs
+dist
+dist-ssr
+.output
+.nitro
+.vinxi
+.tanstack
+
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea
+*.swp
+*.swo
+*~
+
+# Testing
+coverage
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+count.txt
+
+# Deployment
+.wrangler
+.vercel
+.netlify
+
+# Development
+*.local
+todos.json
+
+# Supabase
+.supabase
